@@ -142,6 +142,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/manjunath-madar/DSA/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/manjunath-madar/DSA/tree/master/0013-roman-to-integer) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [0989-add-to-array-form-of-integer](https://github.com/manjunath-madar/DSA/tree/master/0989-add-to-array-form-of-integer) |
