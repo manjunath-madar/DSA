@@ -68,6 +68,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0705-design-hashset](https://github.com/manjunath-madar/DSA/tree/master/0705-design-hashset) |
 | [0898-bitwise-ors-of-subarrays](https://github.com/manjunath-madar/DSA/tree/master/0898-bitwise-ors-of-subarrays) |
 | [0989-add-to-array-form-of-integer](https://github.com/manjunath-madar/DSA/tree/master/0989-add-to-array-form-of-integer) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/manjunath-madar/DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1310-xor-queries-of-a-subarray](https://github.com/manjunath-madar/DSA/tree/master/1310-xor-queries-of-a-subarray) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/manjunath-madar/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/manjunath-madar/DSA/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
