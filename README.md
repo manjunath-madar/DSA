@@ -116,6 +116,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0013-roman-to-integer](https://github.com/manjunath-madar/DSA/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/manjunath-madar/DSA/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/manjunath-madar/DSA/tree/master/0049-group-anagrams) |
+| [0058-length-of-last-word](https://github.com/manjunath-madar/DSA/tree/master/0058-length-of-last-word) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [1542-find-longest-awesome-substring](https://github.com/manjunath-madar/DSA/tree/master/1542-find-longest-awesome-substring) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manjunath-madar/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
