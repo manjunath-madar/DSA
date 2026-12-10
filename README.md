@@ -149,6 +149,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0007-reverse-integer](https://github.com/manjunath-madar/DSA/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/manjunath-madar/DSA/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/manjunath-madar/DSA/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/manjunath-madar/DSA/tree/master/0069-sqrtx) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [0989-add-to-array-form-of-integer](https://github.com/manjunath-madar/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1238-circular-permutation-in-binary-representation](https://github.com/manjunath-madar/DSA/tree/master/1238-circular-permutation-in-binary-representation) |
@@ -210,6 +211,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/manjunath-madar/DSA/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/manjunath-madar/DSA/tree/master/0704-binary-search) |
 ## Stack
 |  |
@@ -219,4 +221,8 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/manjunath-madar/DSA/tree/master/0020-valid-parentheses) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/manjunath-madar/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
