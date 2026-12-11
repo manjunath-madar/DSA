@@ -131,6 +131,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/manjunath-madar/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/manjunath-madar/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/manjunath-madar/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0397-integer-replacement](https://github.com/manjunath-madar/DSA/tree/master/0397-integer-replacement) |
@@ -142,6 +143,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/manjunath-madar/DSA/tree/master/0070-climbing-stairs) |
 | [0397-integer-replacement](https://github.com/manjunath-madar/DSA/tree/master/0397-integer-replacement) |
 ## Math
 |  |
@@ -150,6 +152,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0013-roman-to-integer](https://github.com/manjunath-madar/DSA/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/manjunath-madar/DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/manjunath-madar/DSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/manjunath-madar/DSA/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [0989-add-to-array-form-of-integer](https://github.com/manjunath-madar/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1238-circular-permutation-in-binary-representation](https://github.com/manjunath-madar/DSA/tree/master/1238-circular-permutation-in-binary-representation) |
