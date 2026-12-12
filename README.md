@@ -59,6 +59,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0056-merge-intervals](https://github.com/manjunath-madar/DSA/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/manjunath-madar/DSA/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/manjunath-madar/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0088-merge-sorted-array](https://github.com/manjunath-madar/DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/manjunath-madar/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/manjunath-madar/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/manjunath-madar/DSA/tree/master/0169-majority-element) |
@@ -126,6 +127,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | ------- |
 | [0049-group-anagrams](https://github.com/manjunath-madar/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/manjunath-madar/DSA/tree/master/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/manjunath-madar/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/manjunath-madar/DSA/tree/master/0169-majority-element) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Dynamic Programming
@@ -228,4 +230,8 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/manjunath-madar/DSA/tree/master/0069-sqrtx) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/manjunath-madar/DSA/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
