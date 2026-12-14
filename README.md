@@ -63,6 +63,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0118-pascals-triangle](https://github.com/manjunath-madar/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/manjunath-madar/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/manjunath-madar/DSA/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/manjunath-madar/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/manjunath-madar/DSA/tree/master/0575-distribute-candies) |
@@ -102,6 +103,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0049-group-anagrams](https://github.com/manjunath-madar/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/manjunath-madar/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/manjunath-madar/DSA/tree/master/0169-majority-element) |
+| [0219-contains-duplicate-ii](https://github.com/manjunath-madar/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/manjunath-madar/DSA/tree/master/0575-distribute-candies) |
@@ -234,4 +236,8 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/manjunath-madar/DSA/tree/master/0088-merge-sorted-array) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/manjunath-madar/DSA/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
