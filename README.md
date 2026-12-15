@@ -103,6 +103,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0049-group-anagrams](https://github.com/manjunath-madar/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/manjunath-madar/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/manjunath-madar/DSA/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/manjunath-madar/DSA/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/manjunath-madar/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -157,6 +158,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0066-plus-one](https://github.com/manjunath-madar/DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/manjunath-madar/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/manjunath-madar/DSA/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/manjunath-madar/DSA/tree/master/0202-happy-number) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [0989-add-to-array-form-of-integer](https://github.com/manjunath-madar/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1238-circular-permutation-in-binary-representation](https://github.com/manjunath-madar/DSA/tree/master/1238-circular-permutation-in-binary-representation) |
@@ -236,8 +238,13 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/manjunath-madar/DSA/tree/master/0088-merge-sorted-array) |
+| [0202-happy-number](https://github.com/manjunath-madar/DSA/tree/master/0202-happy-number) |
 ## Sliding Window
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/manjunath-madar/DSA/tree/master/0219-contains-duplicate-ii) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/manjunath-madar/DSA/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
