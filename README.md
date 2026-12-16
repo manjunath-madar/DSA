@@ -159,6 +159,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0069-sqrtx](https://github.com/manjunath-madar/DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/manjunath-madar/DSA/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/manjunath-madar/DSA/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/manjunath-madar/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [0989-add-to-array-form-of-integer](https://github.com/manjunath-madar/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1238-circular-permutation-in-binary-representation](https://github.com/manjunath-madar/DSA/tree/master/1238-circular-permutation-in-binary-representation) |
@@ -184,6 +185,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/manjunath-madar/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 ## Divide and Conquer
 |  |
@@ -247,4 +249,8 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/manjunath-madar/DSA/tree/master/0202-happy-number) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/manjunath-madar/DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
