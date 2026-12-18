@@ -160,6 +160,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0070-climbing-stairs](https://github.com/manjunath-madar/DSA/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/manjunath-madar/DSA/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/manjunath-madar/DSA/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/manjunath-madar/DSA/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [0989-add-to-array-form-of-integer](https://github.com/manjunath-madar/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1238-circular-permutation-in-binary-representation](https://github.com/manjunath-madar/DSA/tree/master/1238-circular-permutation-in-binary-representation) |
