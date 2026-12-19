@@ -76,6 +76,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/manjunath-madar/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/manjunath-madar/DSA/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/manjunath-madar/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2295-replace-elements-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/manjunath-madar/DSA/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2683-neighboring-bitwise-xor](https://github.com/manjunath-madar/DSA/tree/master/2683-neighboring-bitwise-xor) |
 ## Bit Manipulation
@@ -111,6 +112,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0705-design-hashset](https://github.com/manjunath-madar/DSA/tree/master/0705-design-hashset) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/manjunath-madar/DSA/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1542-find-longest-awesome-substring](https://github.com/manjunath-madar/DSA/tree/master/1542-find-longest-awesome-substring) |
+| [2295-replace-elements-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Trie
 |  |
 | ------- |
@@ -188,6 +190,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | ------- |
 | [0258-add-digits](https://github.com/manjunath-madar/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
+| [2295-replace-elements-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
