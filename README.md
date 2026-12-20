@@ -127,6 +127,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [1542-find-longest-awesome-substring](https://github.com/manjunath-madar/DSA/tree/master/1542-find-longest-awesome-substring) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manjunath-madar/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/manjunath-madar/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -245,6 +246,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | ------- |
 | [0088-merge-sorted-array](https://github.com/manjunath-madar/DSA/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/manjunath-madar/DSA/tree/master/0202-happy-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/manjunath-madar/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
