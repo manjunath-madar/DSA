@@ -76,6 +76,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/manjunath-madar/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/manjunath-madar/DSA/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/manjunath-madar/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2256-minimum-average-difference](https://github.com/manjunath-madar/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/manjunath-madar/DSA/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2683-neighboring-bitwise-xor](https://github.com/manjunath-madar/DSA/tree/master/2683-neighboring-bitwise-xor) |
@@ -97,6 +98,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | ------- |
 | [1310-xor-queries-of-a-subarray](https://github.com/manjunath-madar/DSA/tree/master/1310-xor-queries-of-a-subarray) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/manjunath-madar/DSA/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
+| [2256-minimum-average-difference](https://github.com/manjunath-madar/DSA/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
