@@ -129,6 +129,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [1542-find-longest-awesome-substring](https://github.com/manjunath-madar/DSA/tree/master/1542-find-longest-awesome-substring) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manjunath-madar/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/manjunath-madar/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manjunath-madar/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
@@ -193,6 +194,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | ------- |
 | [0258-add-digits](https://github.com/manjunath-madar/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
+| [2243-calculate-digit-sum-of-a-string](https://github.com/manjunath-madar/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Divide and Conquer
 |  |
