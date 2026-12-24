@@ -66,6 +66,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0219-contains-duplicate-ii](https://github.com/manjunath-madar/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/manjunath-madar/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0575-distribute-candies](https://github.com/manjunath-madar/DSA/tree/master/0575-distribute-candies) |
 | [0704-binary-search](https://github.com/manjunath-madar/DSA/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/manjunath-madar/DSA/tree/master/0705-design-hashset) |
@@ -169,6 +170,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0258-add-digits](https://github.com/manjunath-madar/DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/manjunath-madar/DSA/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/manjunath-madar/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0989-add-to-array-form-of-integer](https://github.com/manjunath-madar/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1238-circular-permutation-in-binary-representation](https://github.com/manjunath-madar/DSA/tree/master/1238-circular-permutation-in-binary-representation) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/manjunath-madar/DSA/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
