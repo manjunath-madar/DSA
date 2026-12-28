@@ -133,6 +133,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manjunath-madar/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/manjunath-madar/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manjunath-madar/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/manjunath-madar/DSA/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -175,6 +176,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [1238-circular-permutation-in-binary-representation](https://github.com/manjunath-madar/DSA/tree/master/1238-circular-permutation-in-binary-representation) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/manjunath-madar/DSA/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/manjunath-madar/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3894-traffic-signal-color](https://github.com/manjunath-madar/DSA/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -199,6 +201,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/manjunath-madar/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/manjunath-madar/DSA/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
