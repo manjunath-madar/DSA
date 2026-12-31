@@ -269,4 +269,8 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/manjunath-madar/DSA/tree/master/0258-add-digits) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/manjunath-madar/DSA/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
