@@ -115,6 +115,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0705-design-hashset](https://github.com/manjunath-madar/DSA/tree/master/0705-design-hashset) |
 | [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/manjunath-madar/DSA/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1542-find-longest-awesome-substring](https://github.com/manjunath-madar/DSA/tree/master/1542-find-longest-awesome-substring) |
+| [1796-second-largest-digit-in-a-string](https://github.com/manjunath-madar/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/manjunath-madar/DSA/tree/master/2295-replace-elements-in-an-array) |
 ## Trie
 |  |
@@ -129,6 +130,7 @@ LinkedIn: www.linkedin.com/in/manjunath-m-266251401
 | [0058-length-of-last-word](https://github.com/manjunath-madar/DSA/tree/master/0058-length-of-last-word) |
 | [0412-fizz-buzz](https://github.com/manjunath-madar/DSA/tree/master/0412-fizz-buzz) |
 | [1542-find-longest-awesome-substring](https://github.com/manjunath-madar/DSA/tree/master/1542-find-longest-awesome-substring) |
+| [1796-second-largest-digit-in-a-string](https://github.com/manjunath-madar/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/manjunath-madar/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manjunath-madar/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/manjunath-madar/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
